@@ -88,7 +88,7 @@ function FocusedProduct({ product, onClose }) {
             className={`focused-product-layer${isClosing ? " closing" : ""}`}
             role="dialog"
             aria-modal="true"
-            aria-labelledby={`${product.id}-focused-title`}
+            aria-label={product.name}
             onAnimationEnd={handleCloseAnimationEnd}
             ref={focusedLayerRef}
         >
@@ -101,27 +101,11 @@ function FocusedProduct({ product, onClose }) {
             >
             </button>
 
-            <article className="focused-product">
-                <span
-                    className="focused-product-image"
-                    role="img"
-                    aria-label={productImage.label}
-                    style={{
-                        backgroundImage: `linear-gradient(135deg, ${productImage.colors[0]}, ${productImage.colors[1]})`
-                    }}
-                >
-                </span>
-
-                <div className="focused-product-details">
-                    <h2 id={`${product.id}-focused-title`}>
-                        {product.name}
-                    </h2>
-
-                    <p>
-                        {product.description}
-                    </p>
-                </div>
-            </article>
+            <img
+                className="focused-product-image"
+                src={productImage.src}
+                alt={productImage.label}
+            />
         </div>
     );
 }
