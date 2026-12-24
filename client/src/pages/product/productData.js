@@ -272,49 +272,6 @@ const productCategories = [
                 image: createPlaceholderImage("bangle-06", pearlPalette)
             }
         ]
-    },
-    {
-        id: "accessories",
-        name: "Accessories",
-        introduction: "Thoughtful finishing pieces that bring soft shine, delicate detail, and a distinctive touch to everyday styling.",
-        products: [
-            {
-                id: "accessory-01",
-                name: "Pearl Light Hairpin",
-                description: "The Pearl Light Hairpin places softly glowing details along a slender polished line. It adds an elegant point of light to effortless twists, buns, and swept-back styles.",
-                image: createPlaceholderImage("accessory-01", pearlPalette)
-            },
-            {
-                id: "accessory-02",
-                name: "Blush Bloom Brooch",
-                description: "The Blush Bloom Brooch layers abstract petals into a softly dimensional form. Pin it to a lapel, scarf, or dress for a romantic accent with modern restraint.",
-                image: createPlaceholderImage("accessory-02", blushPalette)
-            },
-            {
-                id: "accessory-03",
-                name: "Silver Veil Comb",
-                description: "The Silver Veil Comb follows a graceful line with understated luminous accents. Its clean silhouette secures the hair while adding a quiet, refined finish.",
-                image: createPlaceholderImage("accessory-03", stonePalette)
-            },
-            {
-                id: "accessory-04",
-                name: "Golden Thread Anklet",
-                description: "The Golden Thread Anklet circles the ankle with an airy, delicately textured chain. Its warm shimmer offers an understated detail that catches the light with every step.",
-                image: createPlaceholderImage("accessory-04", champagnePalette)
-            },
-            {
-                id: "accessory-05",
-                name: "Petal Glow Pin",
-                description: "The Petal Glow Pin distills a small blossom into a polished sculptural accent. Its compact form adds a gentle romantic touch to collars, scarves, and carefully gathered fabric.",
-                image: createPlaceholderImage("accessory-05", blushPalette)
-            },
-            {
-                id: "accessory-06",
-                name: "Moonlit Charm",
-                description: "The Moonlit Charm combines a smooth crescent outline with a pearl-inspired point of light. Designed for chains and bracelets, it brings a personal celestial detail to any arrangement.",
-                image: createPlaceholderImage("accessory-06", pearlPalette)
-            }
-        ]
     }
 ];
 
