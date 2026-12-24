@@ -12,15 +12,11 @@ function ProductCard({ product, onSelect }) {
             aria-label={product.name}
             onClick={handleClick}
         >
-            <span
+            <img
                 className="product-card-image"
-                role="img"
-                aria-label={productImage.label}
-                style={{
-                    backgroundImage: `linear-gradient(135deg, ${productImage.colors[0]}, ${productImage.colors[1]})`
-                }}
-            >
-            </span>
+                src={productImage.src}
+                alt={productImage.label}
+            />
         </button>
     );
 }
